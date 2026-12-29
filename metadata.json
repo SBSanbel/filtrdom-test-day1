@@ -1,0 +1,6 @@
+{
+  "name": "Аттестация стажёра FiltrDom — День 1",
+  "description": "Интерактивное веб-приложение для проверки знаний стажёра FiltrDom за первый день обучения с мгновенной обратной связью, разбором ошибок и отчётом для владельца компании.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
